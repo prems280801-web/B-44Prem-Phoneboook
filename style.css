@@ -1,0 +1,101 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container */
+body > h2,
+body > input,
+body > button,
+body > ul {
+    display: block;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Title */
+h2 {
+    text-align: center;
+    margin-top: 30px;
+    color: #333;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* Add button */
+button {
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Contact list */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+/* Each contact card */
+li {
+    background: white;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Text inside list */
+li span {
+    font-size: 14px;
+    color: #333;
+}
+
+/* Buttons inside list */
+li button {
+    margin-left: 8px;
+    padding: 6px 10px;
+    font-size: 12px;
+}
+
+/* Edit button */
+li button:nth-child(3) {
+    background-color: #28a745;
+}
+
+li button:nth-child(3):hover {
+    background-color: #1e7e34;
+}
+
+/* Delete button */
+li button:nth-child(2) {
+    background-color: #dc3545;
+}
+
+li button:nth-child(2):hover {
+    background-color: #a71d2a;
+}
